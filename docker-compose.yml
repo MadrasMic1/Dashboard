@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  Dashboard:
+    image: nginx:alpine
+    container_name: Dashboard
+    restart: always
+    ports:
+      - "8008:80"
+
+    volumes:
+      - ./index.html://config/workspace/Dashboard/index.html:ro
